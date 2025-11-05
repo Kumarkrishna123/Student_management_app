@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Student Management App</string>
+
+    <string name="app_logo">App Logo</string>
+    <string name="add_student">Add Student</string>
+    <string name="edit_student">Edit Student</string>
+    <string name="delete_student">Delete Student</string>
+</resources>
